@@ -1,0 +1,77 @@
+{
+  "categories": [
+    { "id": "all", "name": "Bütün tədbirlər" },
+    { "id": "concert", "name": "Konsert" },
+    { "id": "show", "name": "Şou" },
+    { "id": "kids", "name": "Uşaqlar" },
+    { "id": "tourism", "name": "Turizm" }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "JONY",
+      "date": "19 DEKABR 2026",
+      "location": "Baku Crystal Hall",
+      "price": "60 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600"
+    },
+    {
+      "id": 2,
+      "title": "Moskva Buz Sirki",
+      "date": "25 İYUL 2026",
+      "location": "Circus Sea Breeze",
+      "price": "15 ₼-dən",
+      "ageLimit": "3+",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600"
+    },
+    {
+      "id": 3,
+      "title": "Show Gallery",
+      "date": "HƏR GÜN",
+      "location": "Baku Gallery",
+      "price": "Free",
+      "ageLimit": "",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600"
+    },
+    {
+      "id": 4,
+      "title": "Hans Zimmer, Ludovico Einaudi & Yann Tiersen — Film Music",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=600"
+    },
+    {
+      "id": 5,
+      "title": "Qədim Qobustan və Palçıq Vulkanları Turu",
+      "date": "MÖVSÜMİ",
+      "location": "Qobustan",
+      "price": "35 ₼-dən",
+      "ageLimit": "",
+      "categoryId": "tourism",
+      "isPopular": false,
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=600"
+    },
+    {
+      "id": 6,
+      "title": "Hans Zimmer, Ludovico Einaudi & Yann Tiersen — Film Music",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "tourism",
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=600"
+    }
+  ]
+}
