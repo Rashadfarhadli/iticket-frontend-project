@@ -32,7 +32,7 @@ const CategoryBar = ({ selectedCategory, setSelectedCategory }) => {
               onClick={() => setSelectedCategory(cat.id)}
               className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition border cursor-pointer shrink-0 ${
                 selectedCategory === cat.id
-                  ? 'bg-gray-200 text-gray-900 border-gray-300 hover:bg-gray-300'
+                  ? 'text-gray-900 border-gray-300 hover:bg-gray-300'
                   : 'bg-white text-gray-800 border-gray-200 hover:bg-gray-100 hover:border-gray-300'
               }`}
             >

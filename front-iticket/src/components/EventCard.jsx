@@ -1,8 +1,12 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const EventCard = ({ event }) => {
   return (
-    <div className="relative group cursor-pointer overflow-hidden rounded-2xl h-[320px] w-full bg-gray-100 transition-transform duration-300 hover:-translate-y-1">
+    <Link 
+      to={`/event/${event.id}`} 
+      className="relative group cursor-pointer overflow-hidden rounded-2xl h-[320px] w-full bg-gray-100 transition-transform duration-300 hover:-translate-y-1 block"
+    >
       {/* Şəkil */}
       <img
         src={event.image}
@@ -15,13 +19,13 @@ const EventCard = ({ event }) => {
 
       {/* Yaş Badge (Əgər varsa) */}
       {event.ageLimit && (
-        <span className="absolute top-3 right-3 bg-black/40 backdrop-blur-md text-white text-[10px] font-semibold px-2 py-0.5 rounded-md border border-white/20">
+        <span className="absolute top-3 right-3 bg-black/40 backdrop-blur-md text-white text-[10px] font-semibold px-2 py-0.5 rounded-md border border-white/20 z-10">
           {event.ageLimit}
         </span>
       )}
 
       {/* Məzmun (Tarix, Ad, Məkan) */}
-      <div className="absolute bottom-4 left-4 right-4 text-white">
+      <div className="absolute bottom-4 left-4 right-28 text-white z-10">
         {event.date && (
           <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-300 mb-1">
             {event.date}
@@ -39,11 +43,11 @@ const EventCard = ({ event }) => {
 
       {/* Qiymət Badge (Şəkildəki kimi aşağı sağda) */}
       {event.price && (
-        <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm text-black font-semibold px-3 py-1 rounded-full text-xs shadow-md">
-          {event.price} ₼ -dən
+        <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm text-black font-semibold px-3 py-1 rounded-full text-xs shadow-md z-10">
+          {event.price}
         </div>
       )}
-    </div>
+    </Link>
   );
 };
 

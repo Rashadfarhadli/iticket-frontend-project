@@ -1,25 +1,49 @@
-import { useState, useMemo } from 'react';
+import { useState, useEffect, useMemo } from 'react';
+import axios from 'axios';
 
 // Qiymət mətnini ("60 ₼-dən", "Free") rəqəmə çevirən funksiya
 const parsePrice = (priceStr) => {
-  if (!priceStr || priceStr.toLowerCase() === 'free') return 0;
-  const numericPrice = priceStr.replace(/[^0-9]/g, '');
+  if (!priceStr || String(priceStr).toLowerCase() === 'free') return 0;
+  const numericPrice = String(priceStr).replace(/[^0-9]/g, '');
   return numericPrice ? parseInt(numericPrice, 10) : 0;
 };
 
-export const useEventFilter = (events = []) => {
+export const useEventFilter = () => {
+  const [events, setEvents] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  // Filter State-ləri
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [sortOrder, setSortOrder] = useState('all');
   const [selectedType, setSelectedType] = useState('all');
   const [selectedVenue, setSelectedVenue] = useState('all');
 
-  // Filtrləmə və sıralama hesablama məntiqi
+  // AXIOS İLƏ DATANIN ÇƏKİLMƏSİ (FETCH)
+  useEffect(() => {
+    const fetchEvents = async () => {
+      try {
+        setLoading(true);
+        const response = await axios.get('http://localhost:5000/events');
+        setEvents(response.data);
+      } catch (err) {
+        console.error('Data çəkilərkən xəta baş verdi:', err);
+        setError('Məlumatları yükləmək mümkün olmadı.');
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchEvents();
+  }, []);
+
+  // FILTRLƏMƏ VƏ SIHRALAMA MƏNTİQİ
   const filteredEvents = useMemo(() => {
     let result = events.filter((event) => {
       const matchesCategory = selectedCategory === 'all' || event.categoryId === selectedCategory;
-      const matchesSearch = event.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                            event.location.toLowerCase().includes(searchQuery.toLowerCase());
+      const matchesSearch = event.title?.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                            event.location?.toLowerCase().includes(searchQuery.toLowerCase());
       const matchesType = selectedType === 'all' || event.categoryId === selectedType;
       const matchesVenue = selectedVenue === 'all' || event.location === selectedVenue;
 
@@ -40,13 +64,13 @@ export const useEventFilter = (events = []) => {
   const tourismEvents = useMemo(() => filteredEvents.filter(e => e.categoryId === 'tourism'), [filteredEvents]);
 
   return {
-    // State-lər və Setter-lər
+    loading,
+    error,
     selectedCategory, setSelectedCategory,
     searchQuery, setSearchQuery,
     sortOrder, setSortOrder,
     selectedType, setSelectedType,
     selectedVenue, setSelectedVenue,
-    // Süzülmüş data-lar
     filteredEvents,
     popularEvents,
     tourismEvents

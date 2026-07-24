@@ -11,7 +11,7 @@ const FilterBar = ({
       {/* Sol Sıralama Düyməsi */}
       <button 
         onClick={() => setSortOrder(prev => prev === 'asc' ? 'desc' : (prev === 'desc' ? 'all' : 'asc'))}
-        className="flex items-center justify-center w-9 h-9 rounded-full border border-gray-200/80 bg-white hover:bg-gray-50 transition shrink-0 cursor-pointer"
+        className="flex items-center justify-center w-9 h-9 rounded-full border border-gray-200/80 hover:bg-gray-100/60 transition shrink-0 cursor-pointer"
         title="Sıralama (Ucuzdan Bahaya / Bahadan Ucuza)"
       >
         <svg 
@@ -54,7 +54,7 @@ const FilterBar = ({
         <option value="desc">Əvvəlcə baha olanlar</option>
       </FilterSelect>
 
-      {/* 3. Məkan Filteri (Sizin JSON-dakı məkana tam uyğundur) */}
+      {/* 3. Məkan Filteri */}
       <FilterSelect 
         label="Məkan" 
         value={selectedVenue} 
@@ -72,10 +72,10 @@ const FilterBar = ({
   );
 };
 
-// Filter Komponenti (Bold mətn + Pointer)
+// Filter Komponenti (Fon rəngləri təmizləndi)
 const FilterSelect = ({ label, children, value, onChange }) => {
   return (
-    <div className="relative shrink-0 flex items-center justify-center px-4 py-2 border border-gray-200/90 rounded-full bg-white hover:border-gray-300 transition cursor-pointer">
+    <div className="relative shrink-0 flex items-center justify-center px-4 py-2 border border-gray-200/90 rounded-full hover:border-gray-300 hover:bg-gray-100/60 transition cursor-pointer">
       <div className="flex items-center gap-2.5 text-[13px] font-semibold text-gray-800 pointer-events-none select-none">
         <span>{label}</span>
         <svg 

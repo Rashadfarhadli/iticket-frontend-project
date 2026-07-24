@@ -1,10 +1,34 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import App from './App.jsx';
+import EventDetail from './pages/EventDetail.jsx';
+import Layout from './components/Layout.jsx';
+import { useEventFilter } from './hooks/useEventFilter.js';
+import './index.css';
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const MainApp = () => {
+  const filterProps = useEventFilter();
+
+  return (
+    <Layout 
+      searchQuery={filterProps.searchQuery} 
+      setSearchQuery={filterProps.setSearchQuery}
+      selectedCategory={filterProps.selectedCategory}
+      setSelectedCategory={filterProps.setSelectedCategory}
+    >
+      <Routes>
+        <Route path="/" element={<App filterProps={filterProps} />} />
+        <Route path="/event/:id" element={<EventDetail />} />
+      </Routes>
+    </Layout>
+  );
+};
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <MainApp />
+    </BrowserRouter>
+  </React.StrictMode>
+);
