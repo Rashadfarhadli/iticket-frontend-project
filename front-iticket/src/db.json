@@ -36,7 +36,7 @@
       "location": "Baku Gallery",
       "price": "Free",
       "ageLimit": "",
-      "categoryId": "show",
+      "categoryId": "concert",
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/zUiAHgx5zao7DgW7cgJlYq7PcR5nijC13tNVl44n.jpg"
     },
@@ -47,7 +47,7 @@
       "location": "Kapellhaus",
       "price": "20 ₼-dən",
       "ageLimit": "6+",
-      "categoryId": "concert",
+      "categoryId": "tourism",
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/S8uqnQh7wurgW8Eg4zAqyXXxTJrbEYgQ64XFuEZ6.jpg"
     },
@@ -81,6 +81,94 @@
       "price": "20 ₼-dən",
       "ageLimit": "6+",
       "categoryId": "tourism",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "tourism",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+     {
+      "id": 12,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+     {
+      "id": 12,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "show",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+     {
+      "id": 13,
+      "title": "Moskva Buz Sirki",
+      "date": "26 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "20 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     }
