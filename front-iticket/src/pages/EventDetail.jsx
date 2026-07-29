@@ -19,6 +19,9 @@ import {
 import { faHeart, faClock, faUser } from '@fortawesome/free-regular-svg-icons';
 import { faInstagram, faTiktok, faYoutube } from '@fortawesome/free-brands-svg-icons';
 
+
+import AppBanner from '../components/AppBanner';
+import Footer from '../components//Footer';
 import venueMapImg from '../../public/stul.png'; 
 
 const EventDetail = () => {
@@ -189,7 +192,7 @@ const EventDetail = () => {
               <span className="w-2.5 h-2.5 rounded-full bg-sky-400 inline-block" /> 60 ₼
             </span>
             <span className="flex items-center gap-1.5 text-xs font-semibold text-gray-700 bg-white/80 px-3 py-1.5 rounded-full shadow-sm">
-              <span className="w-2.5 h-2.5 rounded-full bg-purple500 inline-block" /> 85 ₼
+              <span className="w-2.5 h-2.5 rounded-full bg-purple-500 inline-block" /> 85 ₼
             </span>
             <span className="flex items-center gap-1.5 text-xs font-semibold text-gray-700 bg-white/80 px-3 py-1.5 rounded-full shadow-sm">
               <span className="w-2.5 h-2.5 rounded-full bg-indigo-400 inline-block" /> 110 ₼
@@ -320,7 +323,7 @@ const EventDetail = () => {
 
         </div>
 
-        {/* 3. QAYDALAR, MƏKAN VƏ QALEREYA BÖLMƏSİ (ŞƏKİLDƏKİ HİSSƏ) */}
+        {/* 3. QAYDALAR, MƏKAN VƏ QALEREYA BÖLMƏSİ */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 pt-8 border-t border-gray-100">
           
           {/* Sol Tərəf: Qaydalar və Məkan */}
@@ -419,6 +422,15 @@ const EventDetail = () => {
 
         </div>
 
+      </div>
+
+
+          <AppBanner/>
+
+
+      {/* FOOTER KOMPONENTİ BURADA ƏLAVƏ OLUNDU */}
+      <div className="mt-16">
+        <Footer />
       </div>
     </div>
   );

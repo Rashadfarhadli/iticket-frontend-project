@@ -1,14 +1,99 @@
 {
+  "users": [
+    {
+      "id": "1",
+      "name": "Test",
+      "surname": "User",
+      "phone": "+994501234567",
+      "email": "test@ticket.az",
+      "password": "password123"
+    },
+    {
+      "name": "Rashad",
+      "surname": "Farahdov",
+      "phone": "+994513669273",
+      "email": "rashadveb@gmail.com",
+      "password": "Salam123",
+      "id": "IlxLiKwOYFI"
+    },
+    {
+      "name": "Rashad",
+      "surname": "Veb",
+      "phone": "+994+994 (51) 366-92-73",
+      "email": "rashadveb12@gmail.com",
+      "password": "Salam123",
+      "id": "jc313Mx_uFc"
+    },
+    {
+      "name": "elsad ",
+      "surname": "ferhadov",
+      "phone": "+994513669273",
+      "email": "rashad@gmail.com",
+      "password": "Salam123",
+      "id": "HWGyGfFIOJA"
+    },
+    {
+      "name": "eldar",
+      "surname": "abdullayev",
+      "phone": "+994513669273",
+      "email": "eldar@gmail.com",
+      "password": "Salam123",
+      "id": "k6EGjMNLAPY"
+    },
+    {
+      "name": "idris",
+      "surname": "mammadov",
+      "phone": "+994513669273",
+      "email": "idris@gmail.com",
+      "password": "Salam123",
+      "id": "vBB6Eff7Eig"
+    }
+  ],
   "categories": [
-    { "id": "all", "name": "Bütün tədbirlər" },
-    { "id": "concert", "name": "Konsert" },
-    { "id": "show", "name": "Şou" },
-    { "id": "kids", "name": "Uşaqlar" },
-    { "id": "tourism", "name": "Turizm" }
+    {
+      "id": "all",
+      "name": "Bütün tədbirlər"
+    },
+    {
+      "id": "concert",
+      "name": "Konsert"
+    },
+    {
+      "id": "show",
+      "name": "Şou"
+    },
+    {
+      "id": "kids",
+      "name": "Uşaqlar"
+    },
+    {
+      "id": "tourism",
+      "name": "Turizm"
+    }
+  ],
+  "heroSlider": [
+    {
+      "id": "1",
+      "type": "image",
+      "url": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/8EezhPzmPazIUW3iyh0F1XfyXbT5lW79qrDGP5NW.jpg",
+      "title": "Calvin Harris",
+      "date": "24 sentyabr 2026",
+      "location": "Baku Crystal Hall",
+      "price": "250 ₼"
+    },
+    {
+      "id": "2",
+      "type": "video",
+      "url": "https://www.pexels.com/download/video/9823142/",
+      "title": "Formula 1 Azərbaycan Qran Prisi",
+      "date": "İyul 2026",
+      "location": "Sea Breeze",
+      "price": "100 ₼"
+    }
   ],
   "events": [
     {
-      "id": 1,
+      "id": "1",
       "title": "JONY",
       "date": "19 DEKABR 2026",
       "location": "Baku Crystal Hall",
@@ -19,7 +104,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/8EezhPzmPazIUW3iyh0F1XfyXbT5lW79qrDGP5NW.jpg"
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Moskva Buz Sirki",
       "date": "25 İYUL 2026",
       "location": "Circus Sea Breeze",
@@ -30,7 +115,7 @@
       "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600"
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Show Gallery",
       "date": "HƏR GÜN",
       "location": "Baku Gallery",
@@ -41,7 +126,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/zUiAHgx5zao7DgW7cgJlYq7PcR5nijC13tNVl44n.jpg"
     },
     {
-      "id": 4,
+      "id": "4",
       "title": "Hans Zimmer, Ludovico Einaudi & Yann Tiersen — Film Music",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -52,7 +137,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/S8uqnQh7wurgW8Eg4zAqyXXxTJrbEYgQ64XFuEZ6.jpg"
     },
     {
-      "id": 5,
+      "id": "5",
       "title": "Qədim Qobustan və Palçıq Vulkanları Turu",
       "date": "MÖVSÜMİ",
       "location": "Qobustan",
@@ -63,7 +148,7 @@
       "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=600"
     },
     {
-      "id": 6,
+      "id": "6",
       "title": "Hans Zimmer, Ludovico Einaudi & Yann Tiersen — Film Music",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -73,8 +158,8 @@
       "isPopular": true,
       "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=600"
     },
-     {
-      "id": 7,
+    {
+      "id": "7",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -85,7 +170,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
     {
-      "id": 8,
+      "id": "8",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -96,7 +181,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
     {
-      "id": 9,
+      "id": "9",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -107,7 +192,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
     {
-      "id": 10,
+      "id": "10",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -118,7 +203,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
     {
-      "id": 11,
+      "id": "11",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -129,7 +214,7 @@
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
     {
-      "id": 12,
+      "id": "12",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -139,8 +224,8 @@
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
-     {
-      "id": 12,
+    {
+      "id": "13",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -150,8 +235,8 @@
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
-     {
-      "id": 12,
+    {
+      "id": "14",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -161,8 +246,8 @@
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
     },
-     {
-      "id": 13,
+    {
+      "id": "15",
       "title": "Moskva Buz Sirki",
       "date": "26 İYUL 2026",
       "location": "Kapellhaus",
@@ -171,6 +256,18 @@
       "categoryId": "concert",
       "isPopular": true,
       "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/2du8IcCPuMUZ8bouD3lOrXRaaUtT3whhYfpklyv7.jpg"
+    },
+    {
+      "id": "16",
+      "title": "DJ Berat Mert Demir",
+      "date": "31 İYUL 2026",
+      "location": "Kapellhaus",
+      "price": "50 ₼-dən",
+      "ageLimit": "6+",
+      "categoryId": "concert",
+      "isPopular": true,
+      "image": "https://cdn.iticket.az/cdn-cgi/image/width=2560,height=960,quality=92,format=webp/event/cover/Y5hKR3eGIyKnkroZZL3kjAvfCh83qJrH0GBIxeh3.jpg"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

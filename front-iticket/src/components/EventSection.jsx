@@ -1,4 +1,5 @@
 import React, { useRef } from "react";
+import { useNavigate } from "react-router-dom";
 import EventCard from "./EventCard";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -8,6 +9,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 
 const EventSection = ({ events = [], categories = [] }) => {
+  const navigate = useNavigate();
   const popularRef = useRef(null);
   // Digər kateqoriyaların müstəqil scroll olunması üçün ref obyekti
   const categoryRefs = useRef({});
@@ -58,7 +60,7 @@ const EventSection = ({ events = [], categories = [] }) => {
                   type="button"
                   onClick={() => scroll(popularRef, "left")}
                   aria-label="Əvvəlki"
-                  className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600"
+                  className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600 cursor-pointer"
                 >
                   <FontAwesomeIcon icon={faChevronLeft} className="text-xs" />
                 </button>
@@ -67,7 +69,7 @@ const EventSection = ({ events = [], categories = [] }) => {
                   type="button"
                   onClick={() => scroll(popularRef, "right")}
                   aria-label="Növbəti"
-                  className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600"
+                  className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600 cursor-pointer"
                 >
                   <FontAwesomeIcon icon={faChevronRight} className="text-xs" />
                 </button>
@@ -75,7 +77,8 @@ const EventSection = ({ events = [], categories = [] }) => {
 
               <button 
                 type="button" 
-                className="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-black transition"
+                onClick={() => navigate('/category/populyar')}
+                className="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-black transition cursor-pointer"
               >
                 <span>Hamısı</span>
                 <FontAwesomeIcon icon={faArrowRight} className="text-xs" />
@@ -127,7 +130,7 @@ const EventSection = ({ events = [], categories = [] }) => {
                     type="button"
                     onClick={() => scroll(currentRef, "left")}
                     aria-label="Əvvəlki"
-                    className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600"
+                    className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600 cursor-pointer"
                   >
                     <FontAwesomeIcon icon={faChevronLeft} className="text-xs" />
                   </button>
@@ -136,7 +139,7 @@ const EventSection = ({ events = [], categories = [] }) => {
                     type="button"
                     onClick={() => scroll(currentRef, "right")}
                     aria-label="Növbəti"
-                    className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600"
+                    className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition text-gray-600 cursor-pointer"
                   >
                     <FontAwesomeIcon icon={faChevronRight} className="text-xs" />
                   </button>
@@ -144,7 +147,8 @@ const EventSection = ({ events = [], categories = [] }) => {
 
                 <button 
                   type="button" 
-                  className="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-black transition"
+                  onClick={() => navigate(`/category/${category.name.toLowerCase()}`)}
+                  className="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-black transition cursor-pointer"
                 >
                   <span>Hamısı</span>
                   <FontAwesomeIcon icon={faArrowRight} className="text-xs" />

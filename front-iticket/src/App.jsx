@@ -1,4 +1,5 @@
 import React from "react";
+import { Routes, Route } from "react-router-dom"; // BrowserRouter BURADA YOXDUR!
 import HeroSlider from "./components/HeroSlider";
 import SideBanner from "./components/SideBanner";
 import CalendarStrip from "./components/CalendarStrip";
@@ -6,37 +7,22 @@ import FilterBar from "./components/FilterBar";
 import EventSection from "./components/EventSection";
 import AppBanner from "./components/AppBanner";
 import Footer from "./components/Footer";
+import CategoryEvents from "./components/CategoryEvents"; 
+import EventDetail from "./pages/EventDetail";      
 
-function App({ filterProps }) {
+function Home({ filterProps }) {
   const {
     loading,
     error,
-
-    events,
     categories,
-
     sortOrder,
     setSortOrder,
-
     selectedType,
     setSelectedType,
-
     selectedVenue,
     setSelectedVenue,
-
-    searchQuery,
-    setSearchQuery,
-
-    selectedCategory,
-    setSelectedCategory,
-
     filteredEvents,
   } = filterProps;
-
-  // DEBUG
-  console.log("Events:", events);
-  console.log("Categories:", categories);
-  console.log("Filtered Events:", filteredEvents);
 
   return (
     <main className="max-w-[1280px] mx-auto px-4 pt-2 pb-16 space-y-4">
@@ -44,7 +30,6 @@ function App({ filterProps }) {
         <div className="lg:col-span-8 xl:col-span-9">
           <HeroSlider />
         </div>
-
         <div className="lg:col-span-4 xl:col-span-3">
           <SideBanner />
         </div>
@@ -76,10 +61,20 @@ function App({ filterProps }) {
         />
       )}
 
-        <AppBanner />
+      <AppBanner />
       <Footer />
     </main>
   );
 }
 
-export default App;
+export default function App({ filterProps }) {
+  const allEvents = filterProps?.events || [];
+
+  return (
+    <Routes>
+      <Route path="/" element={<Home filterProps={filterProps} />} />
+      <Route path="/category/:categoryName" element={<CategoryEvents events={allEvents} />} />
+      <Route path="/event/:id" element={<EventDetail />} />
+    </Routes>
+  );
+}
