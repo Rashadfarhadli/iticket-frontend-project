@@ -1,5 +1,4 @@
 import React from "react";
-import { Routes, Route } from "react-router-dom"; // BrowserRouter BURADA YOXDUR!
 import HeroSlider from "./components/HeroSlider";
 import SideBanner from "./components/SideBanner";
 import CalendarStrip from "./components/CalendarStrip";
@@ -7,10 +6,9 @@ import FilterBar from "./components/FilterBar";
 import EventSection from "./components/EventSection";
 import AppBanner from "./components/AppBanner";
 import Footer from "./components/Footer";
-import CategoryEvents from "./components/CategoryEvents"; 
-import EventDetail from "./pages/EventDetail";      
 
-function Home({ filterProps }) {
+// App = Ana səhifə məzmunu (Header artıq Layout-da render olunur)
+export default function App({ filterProps }) {
   const {
     loading,
     error,
@@ -64,17 +62,5 @@ function Home({ filterProps }) {
       <AppBanner />
       <Footer />
     </main>
-  );
-}
-
-export default function App({ filterProps }) {
-  const allEvents = filterProps?.events || [];
-
-  return (
-    <Routes>
-      <Route path="/" element={<Home filterProps={filterProps} />} />
-      <Route path="/category/:categoryName" element={<CategoryEvents events={allEvents} />} />
-      <Route path="/event/:id" element={<EventDetail />} />
-    </Routes>
   );
 }
