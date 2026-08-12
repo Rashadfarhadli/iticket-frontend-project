@@ -40,8 +40,23 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [isCartModalOpen, setIsCartModalOpen] = useState(false); // Səbət modalı üçün state
+  // Dark mode — <html>-ə "dark" class-ı əlavə/silir (index.html-dəki script ilkin dəyəri qoyur)
+  const [isDark, setIsDark] = useState(
+    () => typeof document !== "undefined" && document.documentElement.classList.contains("dark")
+  );
   const dropdownRef = useRef(null);
   const navigate = useNavigate();
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (isDark) {
+      root.classList.add("dark");
+      localStorage.setItem("theme", "dark");
+    } else {
+      root.classList.remove("dark");
+      localStorage.setItem("theme", "light");
+    }
+  }, [isDark]);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -95,8 +110,30 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
           {/* Sağ tərəf ikonlar */}
           <div className="flex items-center gap-6 text-gray-800 shrink-0">
 
-            <button className="hover:text-black transition flex items-center cursor-pointer">
-              <FontAwesomeIcon icon={faMoon} className="text-xl" />
+            <button
+              onClick={() => setIsDark((v) => !v)}
+              aria-label="Tema dəyiş"
+              className="hover:opacity-70 transition flex items-center cursor-pointer"
+            >
+              {isDark ? (
+                // Dark mode aktivdir → şəkildəki kimi günəş ikonu (light-a keçmək üçün)
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="1.6"
+                  stroke="currentColor"
+                  className="w-5 h-5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"
+                  />
+                </svg>
+              ) : (
+                <FontAwesomeIcon icon={faMoon} className="text-xl" />
+              )}
             </button>
 
             <button className="flex items-center justify-center w-5 h-5 rounded-full overflow-hidden shrink-0 cursor-pointer">
