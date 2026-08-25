@@ -7,7 +7,7 @@ export default function TransfersSection({ transferSubTab, setTransferSubTab, pa
     <div>
       <h1 className="text-2xl font-bold text-gray-900 mb-6">Transferlər</h1>
 
-      <div className="flex gap-8 border-b border-gray-100 mb-8">
+      <div className="flex gap-8 border-b border-gray-100 mb-8 overflow-x-auto no-scrollbar">
         {["incoming", "sent"].map((tab) => (
           <button key={tab} onClick={() => setTransferSubTab(tab)} className={`pb-3 text-sm font-semibold relative cursor-pointer ${transferSubTab === tab ? "text-gray-900" : "text-gray-400"}`}>
             {tab === "incoming" ? "Gələnələr" : "Göndərilənlər"}

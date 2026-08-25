@@ -83,19 +83,19 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
       <Toaster />
 
       <header className="bg-white pt-4 pb-3 border-b border-gray-100 relative">
-        <div className="max-w-[1280px] mx-auto px-4 flex items-center justify-between gap-6">
+        <div className="max-w-[1280px] mx-auto px-4 flex items-center justify-between gap-2 sm:gap-4 lg:gap-6">
 
           {/* Logo */}
           <Link to="/" className="flex items-center shrink-0">
             <img
               src="public/iticket-logo.png"
               alt="iTicket.az"
-              className="h-13 w-auto object-contain"
+              className="h-10 sm:h-13 w-auto object-contain"
             />
           </Link>
 
-          {/* Search Bar */}
-          <div className="relative flex-1 max-w-[540px]">
+          {/* Search Bar — iticket.az kimi mobil ekranda gizlədilir */}
+          <div className="relative flex-1 max-w-[540px] hidden md:block min-w-0">
             <FontAwesomeIcon
               icon={faMagnifyingGlass}
               className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-sm"
@@ -108,7 +108,7 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
           </div>
 
           {/* Sağ tərəf ikonlar */}
-          <div className="flex items-center gap-6 text-gray-800 shrink-0">
+          <div className="flex items-center gap-3 sm:gap-4 lg:gap-6 text-gray-800 shrink-0">
 
             <button
               onClick={() => setIsDark((v) => !v)}
@@ -177,7 +177,7 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
                   className="flex items-center gap-2 font-normal text-xs text-gray-800 hover:text-black transition cursor-pointer"
                 >
                   <FontAwesomeIcon icon={faUser} className="text-base" />
-                  <span className="text-[13px] font-medium">Profil</span>
+                  <span className="text-[13px] font-medium hidden sm:inline">Profil</span>
                 </button>
 
                 {/* Dropdown Menyu */}
@@ -216,7 +216,7 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
                 className="flex items-center gap-2 font-normal text-xs text-gray-800 hover:text-black transition cursor-pointer"
               >
                 <FontAwesomeIcon icon={faUser} className="text-base" />
-                <span className="text-[13px] font-medium">Daxil Ol</span>
+                <span className="text-[13px] font-medium hidden sm:inline">Daxil Ol</span>
               </button>
             )}
 

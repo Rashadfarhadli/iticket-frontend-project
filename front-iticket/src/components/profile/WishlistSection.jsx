@@ -7,7 +7,7 @@ export default function WishlistSection() {
     <div>
       <h1 className="text-2xl font-bold text-gray-900 mb-6">Sevimlilər</h1>
 
-      <div className="flex gap-8 border-b border-gray-100 mb-12">
+      <div className="flex gap-8 border-b border-gray-100 mb-12 overflow-x-auto no-scrollbar">
         {[
           { id: "event", label: "Tədbir" },
           { id: "artist", label: "İfaçı" }

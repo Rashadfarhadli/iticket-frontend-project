@@ -20,7 +20,7 @@ export default function ReturnsSection() {
           </button>
         </div>
 
-        <div className="flex gap-8 border-b border-gray-100 mb-16">
+        <div className="flex gap-8 border-b border-gray-100 mb-16 overflow-x-auto no-scrollbar">
           {[
             { id: "Gözləmədə", label: "Gözləmədə" },
             { id: "Qəbul edildi", label: "Qəbul edildi" },

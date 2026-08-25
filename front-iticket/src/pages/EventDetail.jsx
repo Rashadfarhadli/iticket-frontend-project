@@ -53,7 +53,7 @@ const EventDetail = () => {
       <div className="max-w-[1280px] mx-auto px-4 space-y-8">
         
         {/* İTİCKET BANER KONTEYNERİ */}
-        <div className="relative w-full rounded-[32px] overflow-hidden h-[520px] bg-[#121316] shadow-xl flex">
+        <div className="relative w-full rounded-[20px] sm:rounded-[32px] overflow-hidden h-[420px] sm:h-[480px] lg:h-[520px] bg-[#121316] shadow-xl flex">
           
           {/* Əsas afişa şəkli */}
           <div className="absolute inset-0 z-0">
@@ -65,8 +65,8 @@ const EventDetail = () => {
           </div>
 
           {/* Sol tərəfdəki mətn və elementlər */}
-          <div className="relative z-20 flex flex-col justify-end p-12 max-w-xl text-white">
-            <h1 className="text-4xl font-extrabold tracking-tight mb-3 drop-shadow-lg">
+          <div className="relative z-20 flex flex-col justify-end p-6 sm:p-8 lg:p-12 max-w-xl text-white">
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight mb-3 drop-shadow-lg">
               {event.title}
             </h1>
             <p className="text-sm text-gray-300 font-medium mb-6 drop-shadow">
@@ -93,7 +93,7 @@ const EventDetail = () => {
 
             {/* Sarı Bilet Al Düyməsi */}
             <div>
-              <button className="bg-[#ffd500] hover:bg-[#f3cc00] text-gray-900 font-bold px-23 py-3.5 rounded-full text-sm transition shadow-lg cursor-pointer tracking-normal">
+              <button className="bg-[#ffd500] hover:bg-[#f3cc00] text-gray-900 font-bold w-full sm:w-auto px-12 sm:px-20 lg:px-23 py-3.5 rounded-full text-sm transition shadow-lg cursor-pointer tracking-normal">
                 Bilet al
               </button>
             </div>
@@ -243,7 +243,7 @@ const EventDetail = () => {
         </div>
 
         {/* 2. TƏSVİR VƏ İFAÇI BÖLMƏSİ */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 pt-4">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10 pt-4">
           <div className="lg:col-span-2 space-y-4">
             <h3 className="text-xl font-extrabold text-gray-900">Təsvir</h3>
             <div className="text-gray-700 space-y-4 text-sm leading-relaxed font-normal">
@@ -324,7 +324,7 @@ const EventDetail = () => {
         </div>
 
         {/* 3. QAYDALAR, MƏKAN VƏ QALEREYA BÖLMƏSİ */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 pt-8 border-t border-gray-100">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10 pt-8 border-t border-gray-100">
           
           {/* Sol Tərəf: Qaydalar və Məkan */}
           <div className="lg:col-span-2 space-y-8">

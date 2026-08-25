@@ -26,7 +26,7 @@ export default function ProfilePage({ user, onLogout }) {
         />
 
         {/* Əsas Profil Hissəsi (Sidebar və Məzmun) */}
-        <div className="flex gap-8 items-start mt-2">
+        <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-start mt-2">
           <Sidebar
             onLogout={onLogout}
             user={currentUser}

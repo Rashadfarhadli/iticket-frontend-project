@@ -2,7 +2,7 @@ import React from 'react';
 
 const SideBanner = () => {
   return (
-    <div className="relative w-[310px] h-[470px] rounded-2xl overflow-hidden shadow-sm border border-gray-100 cursor-pointer group select-none">
+    <div className="relative w-full max-w-[310px] lg:w-[310px] h-[400px] lg:h-[470px] rounded-2xl overflow-hidden shadow-sm border border-gray-100 cursor-pointer group select-none">
       
       {/* 1. ARXA FON ŞƏKİLİ */}
       <img

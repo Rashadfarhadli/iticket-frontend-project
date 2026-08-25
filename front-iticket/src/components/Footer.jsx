@@ -2,6 +2,7 @@ import React from "react";
 // 1. Şəkli öz qovluğundan import et (fayl yolunu özünə uyğun dəyiş):
 import logoImg from "../../public/iticket-logo.png"; 
 
+
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faPhone,

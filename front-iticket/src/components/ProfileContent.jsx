@@ -26,7 +26,7 @@ export default function ProfileContent({
   setPastTransfersOpen
 }) {
   return (
-    <div className="flex-1 bg-white rounded-2xl shadow-sm border border-gray-100 p-8 min-h-[600px] relative">
+    <div className="w-full flex-1 bg-white rounded-2xl shadow-sm border border-gray-100 p-4 sm:p-6 lg:p-8 min-h-[600px] relative">
 
       {activeTab === "tickets" && (
         <TicketsSection subTab={subTab} setSubTab={setSubTab} />

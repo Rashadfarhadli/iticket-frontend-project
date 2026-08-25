@@ -24,7 +24,7 @@ export default function Sidebar({ onLogout, user }) {
   ];
 
   return (
-    <div className="w-[300px] bg-white rounded-2xl shadow-sm border border-gray-100 p-4 shrink-0 max-h-[520px] overflow-y-auto [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:bg-gray-200 [&::-webkit-scrollbar-thumb]:rounded-full">
+    <div className="w-full lg:w-[300px] bg-white rounded-2xl shadow-sm border border-gray-100 p-4 shrink-0 lg:max-h-[520px] lg:overflow-y-auto [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:bg-gray-200 [&::-webkit-scrollbar-thumb]:rounded-full">
       <div className="mb-4 px-3 pt-2">
         <h2 className="font-bold text-gray-900 text-base">{user.name}</h2>
         <p className="text-xs text-gray-400 mt-0.5">{user.email}</p>

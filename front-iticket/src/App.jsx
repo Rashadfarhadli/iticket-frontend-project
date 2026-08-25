@@ -28,7 +28,7 @@ export default function App({ filterProps }) {
         <div className="lg:col-span-8 xl:col-span-9">
           <HeroSlider />
         </div>
-        <div className="lg:col-span-4 xl:col-span-3">
+        <div className="lg:col-span-4 xl:col-span-3 hidden lg:block">
           <SideBanner />
         </div>
       </div>

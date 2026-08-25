@@ -50,7 +50,7 @@ const EventSection = ({ events = [], categories = [] }) => {
       {popularEvents.length > 0 && (
         <section className="w-full">
           <div className="flex items-center justify-between mb-6">
-            <h2 className="text-[26px] font-bold text-[#111827]">
+            <h2 className="text-lg sm:text-2xl lg:text-[26px] font-bold text-[#111827]">
               Populyar tədbirlər
             </h2>
 
@@ -120,7 +120,7 @@ const EventSection = ({ events = [], categories = [] }) => {
         return (
           <section key={category.id} className="w-full">
             <div className="flex items-center justify-between mb-6">
-              <h2 className="text-[26px] font-bold text-[#111827]">
+              <h2 className="text-lg sm:text-2xl lg:text-[26px] font-bold text-[#111827]">
                 {category.name}
               </h2>
 

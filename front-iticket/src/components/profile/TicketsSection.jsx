@@ -8,9 +8,9 @@ export default function TicketsSection({ subTab, setSubTab }) {
 
   return (
     <div>
-      <div className="flex justify-between items-center mb-6">
+      <div className="flex flex-wrap justify-between items-center gap-3 mb-6">
         <h1 className="text-2xl font-bold text-gray-900">Biletlər</h1>
-        <div className="relative w-[280px]">
+        <div className="relative w-full sm:w-[280px]">
           <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-gray-400">
             <FontAwesomeIcon icon={faMagnifyingGlass} className="text-xs" />
           </span>
@@ -18,7 +18,7 @@ export default function TicketsSection({ subTab, setSubTab }) {
         </div>
       </div>
 
-      <div className="flex gap-8 border-b border-gray-100 mb-16">
+      <div className="flex gap-8 border-b border-gray-100 mb-16 overflow-x-auto no-scrollbar">
         {["upcoming", "past"].map((tab) => (
           <button key={tab} onClick={() => setSubTab(tab)} className={`pb-3 text-sm font-semibold relative cursor-pointer ${subTab === tab ? "text-gray-900" : "text-gray-400"}`}>
             {tab === "upcoming" ? "Gələcək tədbirlər" : "Keçmiş tədbirlər"}
