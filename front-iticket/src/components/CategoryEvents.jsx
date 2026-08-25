@@ -11,7 +11,7 @@ const CategoryEvents = ({ events = [] }) => {
   const { categoryName } = useParams(); 
   const navigate = useNavigate();
 
-  // Sənin göndərdiyin kateqoriyalar əsasında lüğət (ID <-> Ad uyğunluğu)
+ 
   const categoryDictionary = {
     all: ["bütün tədbirlər", "butun tedbirler", "all"],
     concert: ["konsert", "konzert"],
@@ -25,29 +25,29 @@ const CategoryEvents = ({ events = [] }) => {
     
     const currentUrlParam = decodeURIComponent(categoryName).toLowerCase().trim();
 
-    // 1. "Bütün tədbirlər" yoxlaması
+   
     if (categoryDictionary.all.includes(currentUrlParam)) {
       return true;
     }
 
-    // 2. "Populyar" yoxlaması
+  
     if (currentUrlParam === "populyar" || currentUrlParam === "popular") {
       return event.isPopular === true;
     }
 
-    // 3. Tədbirin daxilindəki kateqoriya məlumatını götürürük
+    
     const eventCategory = (event.category || event.categoryId || event.categoryName || "").toLowerCase().trim();
 
-    // Əgər birbaşa bərabərdirsə (məs: event.category === "tourism" və ya "turizm")
+    
     if (eventCategory === currentUrlParam) {
       return true;
     }
 
-    // 4. Lüğət vasitəsilə ID və Ad uyğunluğunu yoxlayırıq
+   
     for (const [id, synonyms] of Object.entries(categoryDictionary)) {
-      // Əgər URL-dəki söz bu kateqoriyanın sinonimlərindəndirsə VƏ YA ID-dirsə
+     
       if (id === currentUrlParam || synonyms.includes(currentUrlParam)) {
-        // Tədbirin kateqoriyası ya həmin ID-yə, ya da sinonimlərdən birinə bərabər olmalıdır
+        
         if (eventCategory === id || synonyms.includes(eventCategory)) {
           return true;
         }
@@ -57,7 +57,7 @@ const CategoryEvents = ({ events = [] }) => {
     return false;
   });
 
-  // Başlığı səliqəli göstərmək üçün
+  
   const getHeaderTitle = () => {
     if (!categoryName) return "Tədbirlər";
     const lower = decodeURIComponent(categoryName).toLowerCase().trim();

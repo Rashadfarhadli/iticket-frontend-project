@@ -6,9 +6,9 @@ const HeroSlider = () => {
   const [slides, setSlides] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // db.json-dan heroSlider məlumatlarını çəkirik
+
   useEffect(() => {
-    fetch('http://localhost:5000/heroSlider') // json-server ünvanı
+    fetch('http://localhost:5000/heroSlider') 
       .then((res) => res.json())
       .then((data) => setSlides(data))
       .catch((err) => console.error("Slider yüklənmə xətası:", err));
@@ -22,7 +22,6 @@ const HeroSlider = () => {
     setCurrentIndex((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
   };
 
-  // Məlumat hələ yüklənməyibsə səhifənin çökrməsinin qarşısını alırıq
   if (!slides || slides.length === 0) {
     return <div className="w-full h-[240px] sm:h-[340px] lg:h-[470px] bg-neutral-900 rounded-2xl animate-pulse" />;
   }
@@ -32,10 +31,10 @@ const HeroSlider = () => {
   return (
     <div className="relative group w-full h-[240px] sm:h-[340px] lg:h-[470px]">
       
-      {/* Konteynerə 'bg-neutral-900' veririk ki, video geciksə belə ağ yox, tünd görünsün */}
+     
       <div className="relative w-full h-full rounded-2xl overflow-hidden bg-neutral-900">
         
-        {/* Video / Şəkil (db.json-dakı 'type' və ya 'video' dəyərinə görə yoxlayırıq) */}
+      
         {current.type === 'video' || current.video ? (
           <video
             key={`video-${currentIndex}`}
@@ -55,7 +54,6 @@ const HeroSlider = () => {
           />
         )}
 
-        {/* TÜNDLƏŞDİRMƏ LAYER-İ */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/30 pointer-events-none" />
 
         {/* Content Info */}

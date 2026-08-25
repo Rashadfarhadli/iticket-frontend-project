@@ -53,12 +53,12 @@ export default function ReturnsSection() {
         </div>
       </div>
 
-      {/* BİLETİ QAYTARMA MODALI (Return Request Modal - Exact UI) */}
+      
       {isReturnModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-xs p-4">
           <div className="bg-white w-full max-w-[440px] rounded-2xl shadow-2xl overflow-hidden p-6 relative animate-in fade-in zoom-in duration-200">
 
-            {/* Header & Close Button */}
+           
             <div className="flex items-center justify-between pb-4 mb-5 border-b border-gray-100">
               <h3 className="text-base font-bold text-gray-900 tracking-tight">Biletinizi form vasitəsilə qaytarın</h3>
               <button
@@ -69,7 +69,7 @@ export default function ReturnsSection() {
               </button>
             </div>
 
-            {/* Input Field */}
+           
             <div className="flex flex-col gap-1.5 mb-6">
               <label className="text-xs text-gray-500 font-normal">Sifariş nömrəsi</label>
               <input
@@ -81,7 +81,7 @@ export default function ReturnsSection() {
               />
             </div>
 
-            {/* Action Buttons */}
+          
             <div className="flex flex-col gap-2.5">
               <button
                 onClick={() => {

@@ -22,7 +22,7 @@ import { faBell } from '@fortawesome/free-regular-svg-icons';
 import { Toaster } from 'react-hot-toast';
 import AuthModal from '../../src/auth/AuthModal';
 
-// Profil dropdown menyusu — hər elementin öz yolu var
+
 const profileMenu = [
   { path: "/profile/tickets", icon: faTicket, text: "Biletlər" },
   { path: "/profile/transfers", icon: faRightLeft, text: "Transferlər" },
@@ -39,8 +39,8 @@ const profileMenu = [
 const Header = ({ user, onLoginSuccess, onLogout }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [isCartModalOpen, setIsCartModalOpen] = useState(false); // Səbət modalı üçün state
-  // Dark mode — <html>-ə "dark" class-ı əlavə/silir (index.html-dəki script ilkin dəyəri qoyur)
+  const [isCartModalOpen, setIsCartModalOpen] = useState(false); 
+
   const [isDark, setIsDark] = useState(
     () => typeof document !== "undefined" && document.documentElement.classList.contains("dark")
   );
@@ -224,12 +224,12 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
         </div>
       </header>
 
-      {/* SƏBƏT MODALI (Genişləndirilmiş ölçü) */}
+   
       {isCartModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-xs p-4">
           <div className="bg-white w-full max-w-[1100px] h-[85vh] rounded-3xl shadow-2xl overflow-hidden py-16 px-10 relative animate-in fade-in zoom-in duration-200 flex flex-col items-center justify-center text-center">
             
-            {/* Bağlamaq (X) düyməsi */}
+          
             <button 
               onClick={() => setIsCartModalOpen(false)}
               className="absolute top-6 right-6 w-9 h-9 rounded-full bg-gray-50 hover:bg-gray-100 flex items-center justify-center text-gray-500 hover:text-gray-800 transition cursor-pointer"
@@ -237,7 +237,7 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
               <FontAwesomeIcon icon={faXmark} className="text-base" />
             </button>
 
-            {/* Bulud İllüstrasiyası */}
+           
             <div className="w-36 h-28 mb-6 flex items-center justify-center text-gray-200 select-none">
               <svg viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
                 <path d="M92.5 55H32.5C18.421 55 7 43.579 7 29.5C7 16.082 17.518 5.12 30.82 4.072C36.331 1.583 42.585 0.25 49 0.25C65.568 0.25 79.52 11.455 83.21 26.545C86.136 26.035 89.245 25.75 92.5 25.75C106.307 25.75 117.5 36.943 117.5 50.75C117.5 64.557 106.307 75.75 92.5 75.75H35" stroke="#E5E7EB" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
@@ -247,7 +247,7 @@ const Header = ({ user, onLoginSuccess, onLogout }) => {
               </svg>
             </div>
 
-            {/* Başlıq və Mətn */}
+           
             <h3 className="text-xl font-bold text-gray-900 mb-2 tracking-tight">Səbət boşdur</h3>
             <p className="text-xs sm:text-sm text-gray-400 max-w-sm leading-relaxed">
               Hələ heç bir bilet əlavə etməmisiniz. Tədbirlərdən seçin və səbətə əlavə edin.

@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 
 export default function GiftSection() {
-  // Hədiyyə kartı üçün şəkil URL state-i və input nömrəsi
   const [giftCardImage, setGiftCardImage] = useState("BURAYA_ŞƏKİL_LİNKİNİ_YAZ");
   const [giftCode, setGiftCode] = useState("");
 

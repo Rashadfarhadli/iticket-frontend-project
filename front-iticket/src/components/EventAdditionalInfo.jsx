@@ -9,17 +9,17 @@ import {
   faArrowUpRightFromSquare 
 } from '@fortawesome/free-solid-svg-icons';
 
-// Qaydalar, Məkan və Qalereya Komponenti
+
 const EventAdditionalInfo = ({ event }) => {
   const [showMoreRules, setShowMoreRules] = useState(false);
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 pt-8 border-t border-gray-100">
       
-      {/* SOL TƏRƏF: Qaydalar və Məkan Məlumatları */}
+     
       <div className="lg:col-span-2 space-y-8">
         
-        {/* QAYDALAR BÖLMƏSİ */}
+        
         <div className="space-y-4">
           <h3 className="text-xl font-extrabold text-gray-900">Qaydalar</h3>
           
@@ -37,7 +37,7 @@ const EventAdditionalInfo = ({ event }) => {
               Biletin nominal dəyərinə əlavə olaraq 10% xidmət haqqı tətbiq olunur.
             </li>
 
-            {/* "Daha çox" düyməsinə basıldıqda açılan əlavə qaydalar */}
+            
             {showMoreRules && (
               <>
                 <li>
@@ -53,7 +53,7 @@ const EventAdditionalInfo = ({ event }) => {
             )}
           </ul>
 
-          {/* Daha çox / Daha az Düyməsi */}
+         
           <button 
             onClick={() => setShowMoreRules(!showMoreRules)}
             className="flex items-center gap-2 text-xs font-bold text-gray-700 hover:text-black pt-2 cursor-pointer transition mx-auto lg:mx-0"
@@ -63,7 +63,7 @@ const EventAdditionalInfo = ({ event }) => {
           </button>
         </div>
 
-        {/* MƏKAN MƏLUMATLARI BÖLMƏSİ */}
+      
         <div className="space-y-4 pt-4">
           <a 
             href="#" 
@@ -97,7 +97,7 @@ const EventAdditionalInfo = ({ event }) => {
 
       </div>
 
-      {/* SAĞ TƏRƏF: Qalereya */}
+     
       <div className="space-y-4">
         <h3 className="text-xl font-extrabold text-gray-900">Qalereya</h3>
         

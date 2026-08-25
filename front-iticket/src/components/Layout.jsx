@@ -18,7 +18,7 @@ const Layout = ({
 
   return (
     <div className="min-h-screen text-gray-900 font-sans">
-      {/* Yuxarı Naviqasiya (yalnız BİR dəfə burada render olunur) */}
+    
       <Header
         searchQuery={searchQuery}
         setSearchQuery={setSearchQuery}
@@ -27,12 +27,12 @@ const Layout = ({
         onLogout={onLogout}
       />
 
-      {/* Kateqoriya menyusu profil səhifələrində gizlədilir */}
+   
       {!isProfile && (
         <CategoryBar selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory} />
       )}
 
-      {/* Səhifə Məzmunu */}
+    
       {children}
     </div>
   );

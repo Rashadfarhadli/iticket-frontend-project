@@ -3,10 +3,9 @@ import React from "react";
 const AppBanner = () => {
   return (
     <div className="w-full max-w-7xl mx-auto my-12 px-4">
-      {/* 
-        Custom CSS Animasiyaları üçün <style> bloku:
-        Nöqtələrin yuxarı-aşağı və sağa-sola yüngülcə süzülməsi üçün.
-      */}
+      {
+       
+      }
       <style>{`
         @keyframes float-slow {
           0%, 100% { transform: translateY(0px) translateX(0px); opacity: 0.4; }
@@ -29,23 +28,22 @@ const AppBanner = () => {
 
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#FFFDF0] via-[#FFF9D2] to-[#FFE885] p-8 md:p-12 shadow-sm flex flex-col md:flex-row items-center justify-between gap-8 border border-amber-100/50">
         
-        {/* ================= TƏRPƏNƏN SARI NÖQTƏLƏR (PARTICLES) ================= */}
-        {/* Nöqtə 1 (Sağ Yuxarıda) */}
+      
+       
         <span className="absolute top-1/4 right-[28%] w-2.5 h-2.5 bg-amber-400/80 rounded-full blur-[0.5px] animate-float-1 pointer-events-none" />
         
-        {/* Nöqtə 2 (Sol Aşağının Ortası) */}
+       
         <span className="absolute bottom-1/3 left-[30%] w-2 h-2 bg-amber-500/70 rounded-full blur-[0.5px] animate-float-2 pointer-events-none" />
         
-        {/* Nöqtə 3 (Düymələrin Altında) */}
+      
         <span className="absolute bottom-1/4 right-[52%] w-1.5 h-1.5 bg-amber-400/90 rounded-full animate-float-3 pointer-events-none" />
-        
-        {/* Nöqtə 4 (Uzaq Sol) */}
+       
         <span className="absolute top-1/3 left-[5%] w-2 h-2 bg-amber-300/80 rounded-full blur-[1px] animate-float-1 pointer-events-none" />
         
-        {/* Nöqtə 5 (Kiçik Parıltı) */}
+        
         <span className="absolute top-12 right-[15%] w-1.5 h-1.5 bg-amber-300 rounded-full animate-ping opacity-30 pointer-events-none" />
 
-        {/* Sol Tərəf - Mətnlər */}
+        
         <div className="relative z-10 max-w-xl space-y-3 text-center md:text-left">
           <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900 leading-tight">
             Növbəti <span className="text-[#EAB308]">vizual səyahətinizi</span> tapın.
@@ -55,9 +53,9 @@ const AppBanner = () => {
           </p>
         </div>
 
-        {/* Sağ Tərəf - App Mağaza Düymələri */}
+       
         <div className="relative z-10 flex flex-wrap items-center justify-center gap-3 flex-shrink-0">
-          {/* Google Play */}
+         
           <a
             href="https://play.google.com"
             target="_blank"
@@ -73,7 +71,7 @@ const AppBanner = () => {
             </div>
           </a>
 
-          {/* App Store */}
+          
           <a
             href="https://apple.com/app-store"
             target="_blank"

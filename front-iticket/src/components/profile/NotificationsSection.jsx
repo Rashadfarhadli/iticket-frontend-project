@@ -9,7 +9,7 @@ const initialNotifications = {
   recommendations: { email: true, push: true, inApp: false }
 };
 
-// Cədvəl sətirləri (məzmun eyni struktura malikdir)
+
 const notificationRows = [
   {
     key: "eventReminders",

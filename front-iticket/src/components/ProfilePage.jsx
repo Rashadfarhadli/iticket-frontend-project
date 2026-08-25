@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useParams } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import ProfileContent from "./ProfileContent";
-import CategoryBar from "./CategoryBar"; // CategoryBar import edilir
+import CategoryBar from "./CategoryBar"; 
 
 export default function ProfilePage({ user, onLogout }) {
   const { tab } = useParams();
@@ -19,13 +19,13 @@ export default function ProfilePage({ user, onLogout }) {
     <div className="min-h-screen bg-gray-50 py-6 px-4 flex flex-col items-center">
       <div className="w-full max-w-[1200px]">
         
-        {/* Header ilə profilin arasında yerləşən CategoryBar */}
+        
         <CategoryBar 
           selectedCategory={selectedCategory} 
           onSelectCategory={setSelectedCategory} 
         />
 
-        {/* Əsas Profil Hissəsi (Sidebar və Məzmun) */}
+      
         <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-start mt-2">
           <Sidebar
             onLogout={onLogout}

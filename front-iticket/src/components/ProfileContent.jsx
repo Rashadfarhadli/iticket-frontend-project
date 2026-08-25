@@ -10,7 +10,7 @@ import NotificationsSection from "./profile/NotificationsSection";
 import ReturnsSection from "./profile/ReturnsSection";
 import SettingsSection from "./profile/SettingsSection";
 
-// Mövcud (hazırlanmış) bölmələr — qalanları üçün "hazırlanır" mesajı göstərilir
+
 const KNOWN_TABS = [
   "tickets", "transfers", "orders", "wishlist", "wallet",
   "gift", "password", "notifications", "returns", "settings"

@@ -24,7 +24,7 @@ const CategoryBar = ({ selectedCategory, setSelectedCategory }) => {
     <div className="max-w-[1280px] mx-auto px-4 mt-1 mb-4">
       <div className="relative flex items-center">
         
-        {/* Kateqoriyalar Siyahısı */}
+     
         <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar py-1 w-full pr-10">
           {categories.map((cat) => (
             <button
@@ -41,7 +41,7 @@ const CategoryBar = ({ selectedCategory, setSelectedCategory }) => {
           ))}
         </div>
 
-        {/* Sağdakı İrəli Ox Düyməsi */}
+        
         <button 
           aria-label="Sürüşdür"
           className="absolute right-0 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full border border-gray-200 bg-white shadow-sm flex items-center justify-center text-gray-700 hover:bg-gray-100 cursor-pointer transition z-10 shrink-0"

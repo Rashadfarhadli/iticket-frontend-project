@@ -4,13 +4,13 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faChevronLeft, faChevronRight } from '@fortawesome/free-solid-svg-icons';
 
 const CalendarStrip = () => {
-  const days = generateCalendarDays(60); // 60 günlük dinamik tarix
+  const days = generateCalendarDays(60);
   const scrollRef = useRef(null);
 
   const scroll = (direction) => {
     if (scrollRef.current) {
       const { scrollLeft, clientWidth } = scrollRef.current;
-      const scrollAmount = clientWidth * 0.6; // Hər klikdə 60% məsafə qədər sürüşdürür
+      const scrollAmount = clientWidth * 0.6; 
       scrollRef.current.scrollTo({
         left: direction === 'left' ? scrollLeft - scrollAmount : scrollLeft + scrollAmount,
         behavior: 'smooth'
@@ -20,7 +20,7 @@ const CalendarStrip = () => {
 
   return (
     <div className="relative flex items-center mt-6 pt-4 border-t border-gray-100">
-      {/* Sol Ox Düyməsi */}
+     
       <button 
         onClick={() => scroll('left')}
         className="p-2 border border-gray-200 rounded-full hover:bg-gray-100 transition mr-2 bg-white z-10 shadow-sm"
@@ -28,7 +28,7 @@ const CalendarStrip = () => {
         <FontAwesomeIcon icon={faChevronLeft} className="text-xs text-gray-600" />
       </button>
 
-      {/* Sürüşdürülə bilən Tarixlər Zolağı */}
+     
       <div 
         ref={scrollRef}
         className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar py-2 w-full"
@@ -45,7 +45,7 @@ const CalendarStrip = () => {
         ))}
       </div>
 
-      {/* Sağ Ox Düyməsi */}
+    
       <button 
         onClick={() => scroll('right')}
         className="p-2 border border-gray-200 rounded-full hover:bg-gray-100 transition ml-2 bg-white z-10 shadow-sm"

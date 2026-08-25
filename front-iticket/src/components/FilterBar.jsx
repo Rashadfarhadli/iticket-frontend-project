@@ -8,7 +8,6 @@ const FilterBar = ({
   return (
     <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar py-2 my-2">
       
-      {/* Sol Sıralama Düyməsi */}
       <button 
         onClick={() => setSortOrder(prev => prev === 'asc' ? 'desc' : (prev === 'desc' ? 'all' : 'asc'))}
         className="flex items-center justify-center w-9 h-9 rounded-full border border-gray-200/80 hover:bg-gray-100/60 transition shrink-0 cursor-pointer"
@@ -30,7 +29,7 @@ const FilterBar = ({
         </svg>
       </button>
 
-      {/* 1. Tədbir növü */}
+      
       <FilterSelect 
         label="Tədbir növü" 
         value={selectedType} 
@@ -43,7 +42,7 @@ const FilterBar = ({
         <option value="tourism">Turizm</option>
       </FilterSelect>
 
-      {/* 2. Qiymət Çeşidləməsi */}
+      
       <FilterSelect 
         label="Qiymət" 
         value={sortOrder} 
@@ -54,7 +53,7 @@ const FilterBar = ({
         <option value="desc">Əvvəlcə baha olanlar</option>
       </FilterSelect>
 
-      {/* 3. Məkan Filteri */}
+      
       <FilterSelect 
         label="Məkan" 
         value={selectedVenue} 
@@ -72,7 +71,7 @@ const FilterBar = ({
   );
 };
 
-// Filter Komponenti (Fon rəngləri təmizləndi)
+
 const FilterSelect = ({ label, children, value, onChange }) => {
   return (
     <div className="relative shrink-0 flex items-center justify-center px-4 py-2 border border-gray-200/90 rounded-full hover:border-gray-300 hover:bg-gray-100/60 transition cursor-pointer">

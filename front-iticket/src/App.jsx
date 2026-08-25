@@ -7,7 +7,6 @@ import EventSection from "./components/EventSection";
 import AppBanner from "./components/AppBanner";
 import Footer from "./components/Footer";
 
-// App = Ana səhifə məzmunu (Header artıq Layout-da render olunur)
 export default function App({ filterProps }) {
   const {
     loading,

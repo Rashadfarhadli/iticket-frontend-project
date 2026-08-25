@@ -11,10 +11,10 @@ import {
 const EventSection = ({ events = [], categories = [] }) => {
   const navigate = useNavigate();
   const popularRef = useRef(null);
-  // Digər kateqoriyaların müstəqil scroll olunması üçün ref obyekti
+  
   const categoryRefs = useRef({});
 
-  // Sağ-sol oxlar üçün vahid sürüşdürmə funksiyası
+ 
   const scroll = (ref, direction) => {
     if (ref?.current) {
       const scrollAmount = direction === "left" ? -320 : 320;
@@ -33,10 +33,10 @@ const EventSection = ({ events = [], categories = [] }) => {
     );
   }
 
-  // 1. Populyar tədbirlər
+
   const popularEvents = events.filter((event) => event.isPopular);
 
-  // 2. Konsert və "all" bölmələri istisna olunmaqla görünəcək kateqoriyalar
+ 
   const visibleCategories = categories.filter(
     (category) =>
       category.id !== "all" &&
@@ -46,7 +46,7 @@ const EventSection = ({ events = [], categories = [] }) => {
   return (
     <div className="w-full space-y-14 my-6">
 
-      {/* ================= POPULYAR TƏDBİRLƏR ================= */}
+      
       {popularEvents.length > 0 && (
         <section className="w-full">
           <div className="flex items-center justify-between mb-6">
@@ -86,7 +86,7 @@ const EventSection = ({ events = [], categories = [] }) => {
             </div>
           </div>
 
-          {/* Slider Konteyneri: Mətni şəkilin üstündə olan kartlar */}
+         
           <div
             ref={popularRef}
             className="flex gap-4 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
@@ -103,7 +103,7 @@ const EventSection = ({ events = [], categories = [] }) => {
         </section>
       )}
 
-      {/* ================= DİGƏR KATEQORİYALAR ================= */}
+      
       {visibleCategories.map((category) => {
         const categoryEvents = events.filter(
           (event) => event.categoryId === category.id
@@ -111,7 +111,7 @@ const EventSection = ({ events = [], categories = [] }) => {
 
         if (!categoryEvents.length) return null;
 
-        // Hər kateqoriya üçün dinamik ref mənimsədilməsi
+    
         if (!categoryRefs.current[category.id]) {
           categoryRefs.current[category.id] = React.createRef();
         }
@@ -156,7 +156,7 @@ const EventSection = ({ events = [], categories = [] }) => {
               </div>
             </div>
 
-            {/* Slider Konteyneri: Mətni şəkilin altında olan kartlar */}
+            
             <div
               ref={currentRef}
               className="flex gap-4 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"

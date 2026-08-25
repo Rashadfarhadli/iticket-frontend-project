@@ -1,5 +1,5 @@
 import React from "react";
-// 1. Şəkli öz qovluğundan import et (fayl yolunu özünə uyğun dəyiş):
+
 import logoImg from "../../public/iticket-logo.png"; 
 
 
@@ -15,18 +15,18 @@ const Footer = () => {
     <footer className="w-full bg-white text-gray-700 pt-10 pb-6 border-t border-gray-100">
       <div className="max-w-7xl mx-auto px-4">
         
-        {/* Əsas Linklər Bölməsi */}
+       
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12">
           
-          {/* Logo Şəkli və Mətn */}
+        
           <div className="space-y-4">
             
-            {/* ŞƏKİL LOGO BURADADIR */}
+          
             <a href="/" className="inline-block">
               <img
                 src={"../../public/iticket-logo.png"} 
                 alt="iTicket.az" 
-                className="h-17 w-auto object-contain" // Hündürlüyü lazımi kimi h-8, h-10 edə bilərsən
+                className="h-17 w-auto object-contain" 
               />
             </a>
 

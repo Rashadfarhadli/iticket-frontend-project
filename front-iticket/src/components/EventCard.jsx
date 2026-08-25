@@ -29,7 +29,7 @@ const EventCard = ({ event, isPopular = false }) => {
           </div>
         )}
 
-        {/* A) ƏGƏR POPULYAR TƏDBİRDİRSƏ: Mətnlər Şəkilin ÜSTÜNDƏ yerləşir */}
+       
         {isPopular && (
           <>
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
@@ -52,7 +52,6 @@ const EventCard = ({ event, isPopular = false }) => {
         )}
       </div>
 
-      {/* B) ƏGƏR DİGƏR TƏDBİRDİRSƏ: Şəkildəki kimi mətnlər ŞƏKİLİN ALTINDA yerləşir */}
       {!isPopular && (
         <div className="mt-3 px-0.5 space-y-1">
           {/* Tarix */}
@@ -62,12 +61,12 @@ const EventCard = ({ event, isPopular = false }) => {
             </p>
           )}
 
-          {/* Başlıq */}
+        
           <h3 className="text-[15px] font-extrabold text-[#111827] leading-snug tracking-tight line-clamp-2 group-hover:text-black">
             {event.title}
           </h3>
 
-          {/* Məkan / Alt Mətn */}
+         
           {(event.location || event.description) && (
             <p className="text-[13px] font-medium text-gray-400 line-clamp-1">
               {event.location || event.description}
